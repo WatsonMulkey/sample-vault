@@ -1,8 +1,9 @@
 # SampleVault — Ableton Live Project Cataloger
 
+## Status: Paused — pre-PRD, Watson writing PRD and Figma designs
+
 ## Project Overview
 - **What**: Desktop tool for cataloging Ableton Live projects by key/pitch
-- **Status**: Pre-PRD — scaffolding and planning phase
 - **Tracking**: Linear, FOI team, SampleVault label
 - **Repo**: github.com/WatsonMulkey/sample-vault (public)
 
